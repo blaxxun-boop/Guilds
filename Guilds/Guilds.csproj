@@ -209,6 +209,7 @@
         <EmbeddedResource Include="Icons\guildPlayerIcon.png"/>
         <EmbeddedResource Include="translations\English.yml"/>
         <EmbeddedResource Include="translations\French.yml"/>
+        <EmbeddedResource Include="translations\Ukrainian.yml"/>
         <EmbeddedResource Include="Icons\Achievements\*.png"/>
     </ItemGroup>
     <ItemGroup>
